@@ -1,5 +1,11 @@
 [Welcome to the leaflet-control-geocoder wiki!](https://github.com/barionleg/leaflet-control-geocoder/wiki/Home/)
 
+https://www.youtube.com/watch?v=rEa_S_HiKxs
+
+<img width="695" height="392" alt="image" src="https://github.com/user-attachments/assets/f859422b-77b8-4936-8984-478c3537a435" />
+
+მადლობა მარადის, ძებნის კოდის მოწოდებისათვის!
+
 used example:  https://barionleg.github.io/leaflet.control.opacity/amix5.html
 
 .html index code on lines:  10, 17, 58 - 79 
