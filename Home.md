@@ -4,6 +4,7 @@ used example:  https://barionleg.github.io/leaflet.control.opacity/amix5.html
 
 .html index code on lines:  10, 17, 58 - 79 
 
+<img width="1361" height="600" alt="image" src="https://github.com/user-attachments/assets/6ce702e3-ea02-4f29-bab3-99d101faaa02" />
 
 
 
