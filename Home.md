@@ -33,8 +33,34 @@ https://barionleg.github.io/leaflet-control-geocoder/docs/classes/bing.html
 
 # we changed to master branche in hope to find any working links to code
 
+https://barionleg.github.io/leaflet-control-geocoder/demo-unpkg/index.html
 
+<img width="502" height="333" alt="image" src="https://github.com/user-attachments/assets/c4472759-5c10-4600-bd82-254bebf69575" />
 
+https://barionleg.github.io/leaflet-control-geocoder/demo-webpack/index.html
+
+https://barionleg.github.io/leaflet-control-geocoder/demo/index.html
+
+https://barionleg.github.io/leaflet-control-geocoder/demo-rollup/index.html
+
+https://barionleg.github.io/leaflet-control-geocoder/demo-esbuild/index.html
+
+so, with no screenshoots are clear there where no results inclusive
+
+https://barionleg.github.io/leaflet-control-geocoder/index.html
+
+so, we can research in the futchure with some other enthusiast lokal, I mean French coder, I would like a she, to color upp a bit research in 
+
+rhames of "cherche la femme" and to have at least one or a few memory of french relatives ... except those occupants, like I märked before ...
+
+leider no one free relations under 14 years "av visstellse" in "ხილ-ბოსტან gården"  ...
+
+idea of so popullar "french love & french kiss" goes to slavery archive, together with girlo-тайна, ДРеволюсиR, LuBricantes (ЛивриКянТеес) & rгеВерсялите, but we keep a hope that a free relations are possible without any prisecourants on a genesis device, wich never arrives sky gates on sky dates with me ... and no matter who sales "dattes frukt", if that garden are under slavery ... but how?
+
+only Theatres was, who playd those roots and like we known in Physic imitators who playng by honore of relatives, cant change any scenario, othervice it loose its ide of respect too roots by different time continumes ...
+
+# ... leider ide of to meet (att mötta, like in MARMÖTTAN ⟨reværsalt⟩ ИАттОmЯ AM= I'm all together reværsalt are about NOTA and too meet died husbands att WWII, wich was "ödlad" i Georgien och kommit tillbaka, saw here girls with named Gelodie, Melodie etc, wich means on Georgien.fr: "I waited for you", like a liric from romantic songs, but crasched and ruined and girls and wemen abandoned to wait without and! So I reccomend to keep my edge and where bornes better ideas, then in morning bed with two, who waited so long, with possibility to share "the man" with hungry "famm" systers, to strong those gen by CAUCASCIIan roots ...), why to watch such TV, whoo says are yours,but never comes to you, because they are terrorised?!
+... leider ide of to meet  Janne D'Arks "descendants, arrière-petits-enfants" are still på flücht och AusSchwitz = Refugees from Schweiz, inklusive ARD TB (TV later, with ARTE fillials etc, loosing Freedoms ide, replaces by  probably "one idea or one function" replicants and robots, with no TV-TEXT channels .... ) with those KÖNST moved to KÖNSTLAGERS to keep those infrastructures of KÖNST or ART PRODUCTION? Then what idea have to drink Alpen Mölk, if it not are not milked by original Milkmade, but only those replikas, managed on distance like many ... 
 
 https://www.youtube.com/watch?v=rEa_S_HiKxs
 
