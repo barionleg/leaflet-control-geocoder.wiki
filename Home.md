@@ -13,6 +13,20 @@ no Nominatim, Bing or Mapbox versions function for the moment ...
 
 <img width="960" height="470" alt="image" src="https://github.com/user-attachments/assets/1962d9c9-f01f-40c3-927b-a59f10bf7090" />
 
+___
+
+https://barionleg.github.io/leaflet-control-geocoder/
+
+<img width="939" height="466" alt="image" src="https://github.com/user-attachments/assets/f054b161-b0f1-4448-98a4-c2e0c76a241f" />
+
+opening error link, we see probably obgelaufen (outdated) mapbox token
+
+https://a.tiles.mapbox.com/v4/mapbox.streets/2/1/1.png?access_token=pk.eyJ1IjoibGllZG1hbiIsImEiOiJjazIwZTYybGEwMW5jM2lucjh3dDUza3FkIn0.JRVZy7TO_lX7tjGUBkuLLw
+
+# so we just try rebuild other repo links *mmmmmmmmmmmmmmmmmmmmmmmmmmmm
+
+
+
 
 https://www.youtube.com/watch?v=rEa_S_HiKxs
 
