@@ -1,5 +1,19 @@
 [Welcome to the leaflet-control-geocoder wiki!](https://github.com/barionleg/leaflet-control-geocoder/wiki/Home/)
 
+
+
+
+http://www.liedman.net/leaflet-control-geocoder/
+
+no Nominatim, Bing or Mapbox versions function for the moment ...
+
+<img width="957" height="473" alt="image" src="https://github.com/user-attachments/assets/4dcae793-ec47-496f-8cc4-b12ea7a6ceda" />
+
+# using even webarchive version, no visible result, leider, so we try to repear self repository code, to save great experiments, like we does in almoset all other cases, in our CodeSaving & CodeComposning benevole peast!
+
+<img width="960" height="470" alt="image" src="https://github.com/user-attachments/assets/1962d9c9-f01f-40c3-927b-a59f10bf7090" />
+
+
 https://www.youtube.com/watch?v=rEa_S_HiKxs
 
 <img width="695" height="392" alt="image" src="https://github.com/user-attachments/assets/f859422b-77b8-4936-8984-478c3537a435" />
