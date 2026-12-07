@@ -25,6 +25,14 @@ https://a.tiles.mapbox.com/v4/mapbox.streets/2/1/1.png?access_token=pk.eyJ1Ijoib
 
 # so we just try rebuild other repo links *mmmmmmmmmmmmmmmmmmmmmmmmmmmm
 
+so on github branche only well working documentation 
+
+https://barionleg.github.io/leaflet-control-geocoder/docs/classes/bing.html
+
+<img width="912" height="535" alt="image" src="https://github.com/user-attachments/assets/97369e15-f2e7-4011-9178-12921f2dfe4c" />
+
+# we changed to master branche in hope to find any working links to code
+
 
 
 
